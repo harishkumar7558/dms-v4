@@ -26,7 +26,6 @@ import DashboardPage from "@/pages/DashboardPage";
 import DocumentAnalysis from "@/pages/DocumentAnalysis";
 import { DocumentViewForm } from "@/pages/DocumentViewForm";
 import UploadFiles from "@/pages/UploadFiles";
-import { VendorMasterPage } from "@/pages/VendorMasterPage";
 import { createBrowserRouter } from "react-router-dom";
 import ProtectedRoute from "./ProtectedRoute";
 import UploadManagement from "@/pages/UploadManagement";
